@@ -1,0 +1,21 @@
+<div class="card">
+  <h2>Manage Patient Feedbacks</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Patient Name</th>
+        <th>Email</th>
+        <th>Rating</th>
+        <th>Message</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let f of feedbacks">
+        <td>{{ f.patientName }}</td>
+        <td>{{ f.patientEmail }}</td>
+        <td>{{ f.rating }} / 5</td>
+        <td>{{ f.message }}</td>
+      </tr>
+    </tbody>
+  </table>
+</div>

@@ -1,0 +1,43 @@
+<header class="navbar">
+  <div class="nav-container">
+    <div class="logo">
+      <span class="logo-icon">🦷</span> Dental<span>Care</span>
+    </div>
+
+    <nav class="nav-links">
+      <a routerLink="/guest/home" routerLinkActive="active" [routerLinkActiveOptions]="{exact:true}">Home</a>
+      <a routerLink="/guest/about-us" routerLinkActive="active">About</a>
+      <a routerLink="/guest/service" routerLinkActive="active">Services</a>
+      <a routerLink="/guest/contactus" routerLinkActive="active">Contact</a>
+      <a routerLink="/guest/register" routerLinkActive="active">Register</a>
+      <a routerLink="/guest/login" class="login-btn">Login</a>
+    </nav>
+  </div>
+</header>
+
+<main class="main-content">
+  <router-outlet></router-outlet>
+</main>
+
+<footer class="footer">
+  <div class="footer-content">
+    <div>
+      <h3>🦷 DentalCare</h3>
+      <p>Your smile, our priority. Best dental care in your city.</p>
+    </div>
+    <div>
+      <h4>Quick Links</h4>
+      <a routerLink="/guest/home">Home</a>
+      <a routerLink="/guest/service">Services</a>
+      <a routerLink="/guest/contactus">Contact</a>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <p>📍 Pune, Maharashtra</p>
+      <p>📞 +91 98765 43210</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2026 Dental Clinic Management System. All Rights Reserved.</p>
+  </div>
+</footer>

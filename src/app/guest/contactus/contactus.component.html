@@ -1,0 +1,25 @@
+<div class="contact-container">
+  <div class="card">
+    <h2>Contact Dental Clinic</h2>
+    <p class="sub-text">Have questions about treatments or appointments? Send us an enquiry.</p>
+    <div *ngIf="submitted" class="success-msg">Thank you! Your enquiry has been submitted to Dental Clinic.</div>
+    <form (ngSubmit)="submitEnquiry()">
+      <label>Full Name</label>
+      <input type="text" [(ngModel)]="enquiry.name" name="name" required placeholder="Enter your name">
+
+      <label>Email Address</label>
+      <input type="email" [(ngModel)]="enquiry.email" name="email" required placeholder="Enter your email">
+
+      <label>Phone Number</label>
+      <input type="text" [(ngModel)]="enquiry.phone" name="phone" required placeholder="Enter mobile number">
+
+      <label>Subject</label>
+      <input type="text" [(ngModel)]="enquiry.subject" name="subject" required placeholder="Treatment / Pricing / Timing">
+
+      <label>Message</label>
+      <textarea rows="4" [(ngModel)]="enquiry.message" name="message" required placeholder="Write your message here..."></textarea>
+
+      <button type="submit" class="btn btn-primary">Send Enquiry</button>
+    </form>
+  </div>
+</div>

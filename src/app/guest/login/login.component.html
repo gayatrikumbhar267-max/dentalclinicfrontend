@@ -1,0 +1,14 @@
+<div class="auth-box card">
+  <h2>Dental Clinic Login</h2>
+  <p class="hint">Enter any Gmail/Name for User Portal, or <b>admin&#64;123</b> for Admin Panel</p>
+  <form (ngSubmit)="onLogin()">
+    <label>Email / Gmail</label>
+    <input type="text" [(ngModel)]="email" name="email" required placeholder="yourname@gmail.com or admin@123">
+
+    <label>Password</label>
+    <input type="password" [(ngModel)]="password" name="password" required placeholder="Enter password">
+
+    <button type="submit" class="btn btn-primary full-btn">Login</button>
+  </form>
+  <p class="switch-link">New patient? <a routerLink="/guest/register">Create account</a></p>
+</div>

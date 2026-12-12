@@ -1,0 +1,11 @@
+h2 {
+  color: #1e1b4b;
+  margin-bottom: 16px;
+}
+.paid-badge {
+  background-color: #dcfce7;
+  color: #166534;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-weight: 600;
+}

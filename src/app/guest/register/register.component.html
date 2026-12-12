@@ -1,0 +1,19 @@
+<div class="auth-box card">
+  <h2>Patient Registration</h2>
+  <form (ngSubmit)="onRegister()">
+    <label>Full Name</label>
+    <input type="text" [(ngModel)]="user.name" name="name" required placeholder="Enter full name">
+
+    <label>Email (Gmail)</label>
+    <input type="email" [(ngModel)]="user.email" name="email" required placeholder="example@gmail.com">
+
+    <label>Phone Number</label>
+    <input type="text" [(ngModel)]="user.phone" name="phone" required placeholder="Enter phone number">
+
+    <label>Password</label>
+    <input type="password" [(ngModel)]="user.password" name="password" required placeholder="Create password">
+
+    <button type="submit" class="btn btn-primary full-btn">Register</button>
+  </form>
+  <p class="switch-link">Already registered? <a routerLink="/guest/login">Login here</a></p>
+</div>

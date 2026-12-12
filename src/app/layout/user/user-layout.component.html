@@ -1,0 +1,18 @@
+<header class="topbar">
+  <div class="logo-wrap">
+    <span class="tooth">🦷</span> <span class="brand">SmileCare</span>
+  </div>
+
+  <nav class="nav-links">
+    <a routerLink="/user/patient-book" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}">Book Appointment</a>
+    <a routerLink="/user/my-appointment" routerLinkActive="active">My Appointment</a>
+    <a routerLink="/user/patient-feedback" routerLinkActive="active"> Feedback</a>
+    <a routerLink="/user/patient-payment" routerLinkActive="active">Payment</a>
+    
+    <button class="logout-btn" (click)="logout()">Logout</button>
+  </nav>
+</header>
+
+<div class="page-body">
+  <router-outlet></router-outlet>
+</div>

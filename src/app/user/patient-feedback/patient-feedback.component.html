@@ -1,0 +1,22 @@
+<div class="card feedback-box">
+  <h2>Submit Patient Feedback</h2>
+  <div *ngIf="success" class="alert-success">Thank you for your valuable feedback!</div>
+  <form (ngSubmit)="submitFeedback()">
+    <label>Your Name</label>
+    <input type="text" [(ngModel)]="feedback.patientName" name="patientName" required placeholder="Enter your name">
+
+    <label>Rating (1 to 5)</label>
+    <select [(ngModel)]="feedback.rating" name="rating">
+      <option [value]="5">5 - Excellent</option>
+      <option [value]="4">4 - Very Good</option>
+      <option [value]="3">3 - Good</option>
+      <option [value]="2">2 - Average</option>
+      <option [value]="1">1 - Poor</option>
+    </select>
+
+    <label>Your Experience / Review</label>
+    <textarea rows="4" [(ngModel)]="feedback.message" name="message" required placeholder="Share your treatment experience..."></textarea>
+
+    <button type="submit" class="btn btn-primary">Submit Feedback</button>
+  </form>
+</div>

@@ -1,0 +1,23 @@
+<div class="card">
+  <h2>Manage Enquiries</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Phone</th>
+        <th>Subject</th>
+        <th>Message</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let e of enquiries">
+        <td>{{ e.name }}</td>
+        <td>{{ e.email }}</td>
+        <td>{{ e.phone }}</td>
+        <td>{{ e.subject }}</td>
+        <td>{{ e.message }}</td>
+      </tr>
+    </tbody>
+  </table>
+</div>

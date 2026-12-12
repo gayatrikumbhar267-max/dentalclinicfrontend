@@ -1,0 +1,17 @@
+<div class="admin-wrapper">
+  <aside class="sidebar">
+    <div class="brand">Dental Clinic - Admin</div>
+    <p class="admin-tag">admin&#64;123</p>
+    <nav class="side-nav">
+      <a routerLink="/admin/dashboard" routerLinkActive="active">Dashboard</a>
+      <a routerLink="/admin/manage-dentist" routerLinkActive="active">Manage Dentist</a>
+      <a routerLink="/admin/manage-feedback" routerLinkActive="active">Manage Feedback</a>
+      <a routerLink="/admin/manage-payment" routerLinkActive="active">Manage Payment</a>
+      <a routerLink="/admin/manage-enquiries" routerLinkActive="active">Manage Enquiries</a>
+    </nav>
+    <button class="btn btn-danger logout-btn" (click)="logout()">Logout</button>
+  </aside>
+  <section class="content-area">
+    <router-outlet></router-outlet>
+  </section>
+</div>

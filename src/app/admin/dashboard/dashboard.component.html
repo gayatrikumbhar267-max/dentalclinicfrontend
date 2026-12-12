@@ -1,0 +1,35 @@
+<h2>Admin Dashboard</h2>
+
+<div class="cards" style="display:flex;gap:15px;margin-bottom:20px;">
+  <div class="card" *ngFor="let c of cards" [style.borderTopColor]="c.color" style="border-top:4px solid;padding:15px;background:white;flex:1;text-align:center;">
+    <h3>{{ c.value }}</h3>
+    <p>{{ c.title }}</p>
+  </div>
+</div>
+
+<div class="recent-card" style="background:white;padding:15px;">
+  <h3>book Appointments</h3>
+  <table border="1" width="100%" cellpadding="8" style="border-collapse:collapse;">
+    <thead>
+      <tr>
+        <th>Patient</th>
+        <th>Service</th>
+        <th>Date</th>
+        <th>Status</th>
+        <th>Action</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let app of bookAppointments">
+        <td>{{ app.patientName }}</td>
+        <td>{{ app.service }}</td>
+        <td>{{ app.date }}</td>
+        <td>{{ app.status }}</td>
+        <td><button (click)="deleteRow(app._id)" style="background:red;color:white;border:none;padding:5px 10px;cursor:pointer;border-radius:4px;">Delete</button></td>
+      </tr>
+      <tr *ngIf="bookAppointments.length === 0">
+        <td colspan="6" align="center">No data</td>
+      </tr>
+    </tbody>
+  </table>
+</div>

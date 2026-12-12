@@ -1,0 +1,35 @@
+<div class="card book-box">
+  <h2>Book Dental Appointment</h2>
+  <form (ngSubmit)="onBook()">
+    <label>Patient Name</label>
+    <input type="text" [(ngModel)]="booking.patientName" name="patientName" required placeholder="Enter patient name">
+
+    <label>Patient Email</label>
+    <input type="email" [(ngModel)]="booking.patientEmail" name="patientEmail" required>
+
+    
+
+    <label>Select Treatment</label>
+    <select [(ngModel)]="booking.service" name="service">
+      <option value="Teeth Cleaning & Polishing">Teeth Cleaning & Polishing</option>
+      <option value="Root Canal Treatment">Root Canal Treatment</option>
+      <option value="Teeth Whitening">Teeth Whitening</option>
+      <option value="Dental Braces">Dental Braces</option>
+      <option value="General Checkup">General Checkup</option>
+    </select>
+
+    <label>Preferred Date</label>
+    <input type="date" [(ngModel)]="booking.date" name="date" required>
+
+    <label>Preferred Time Slot</label>
+    <select [(ngModel)]="booking.time" name="time">
+      <option value="10:30 AM">10:30 AM</option>
+      <option value="12:00 PM">12:00 PM</option>
+      <option value="04:00 PM">04:00 PM</option>
+      <option value="06:30 PM">06:30 PM</option>
+    </select>
+
+    <button type="submit" class="btn btn-primary">Confirm Appointment</button>
+  </form>
+   
+</div>

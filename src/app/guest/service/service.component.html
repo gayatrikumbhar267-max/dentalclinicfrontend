@@ -1,0 +1,11 @@
+<h2 class="page-title">Dental Clinic Services</h2>
+<div class="service-grid">
+  <div class="card service-card" *ngFor="let s of services">
+    <div class="service-header">
+      <h3>{{ s.name }}</h3>
+      <span class="price-badge">{{ s.price }}</span>
+    </div>
+    <p>{{ s.desc }}</p>
+    <a routerLink="/guest/login" class="btn btn-primary">Book Now</a>
+  </div>
+</div>

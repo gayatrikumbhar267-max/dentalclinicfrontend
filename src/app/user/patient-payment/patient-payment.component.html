@@ -1,0 +1,23 @@
+<div class="card payment-box">
+  <h2>Online Consultation & Treatment Payment</h2>
+  <div *ngIf="paid" class="alert-paid">Payment of ₹{{ payment.amount }} Successful! Transaction ID: {{ payment.transactionId }}</div>
+  <form (ngSubmit)="makePayment()">
+    <label>Patient Name</label>
+    <input type="text" [(ngModel)]="payment.patientName" name="patientName" required placeholder="Enter patient name">
+
+    <label>Amount (₹ INR)</label>
+    <input type="number" [(ngModel)]="payment.amount" name="amount" required>
+
+    <label>Payment Mode</label>
+    <select [(ngModel)]="payment.paymentMethod" name="paymentMethod">
+      <option value="UPI">UPI (GPay / PhonePe / Paytm)</option>
+      <option value="Credit/Debit Card">Credit / Debit Card</option>
+      <option value="Net Banking">Net Banking</option>
+    </select>
+
+    <label>Transaction Reference ID</label>
+    <input type="text" [(ngModel)]="payment.transactionId" name="transactionId" required>
+
+    <button type="submit" class="btn btn-primary">Pay Now</button>
+  </form>
+</div>

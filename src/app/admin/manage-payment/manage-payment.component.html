@@ -1,0 +1,23 @@
+<div class="card">
+  <h2>Manage Patient Payments</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Patient Name</th>
+        <th>Amount (₹)</th>
+        <th>Payment Method</th>
+        <th>Transaction ID</th>
+        <th>Status</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let p of payments">
+        <td>{{ p.patientName }}</td>
+        <td>₹{{ p.amount }}</td>
+        <td>{{ p.paymentMethod }}</td>
+        <td>{{ p.transactionId }}</td>
+        <td><span class="paid-badge">{{ p.status }}</span></td>
+      </tr>
+    </tbody>
+  </table>
+</div>

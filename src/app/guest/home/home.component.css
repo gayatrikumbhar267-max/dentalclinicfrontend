@@ -1,0 +1,122 @@
+.home-page {
+  font-family: 'Segoe UI', sans-serif;
+  background: #f8fafc;
+  margin: 0;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff;
+  padding: 12px 40px;
+  border-bottom: 1px solid #eee;
+}
+.logo {
+  font-weight: 800;
+  color: #0f172a;
+}
+nav a {
+  margin-left: 18px;
+  font-size: 14px;
+  color: #555;
+  cursor: pointer;
+}
+nav a.active {
+  color: #0ea5e9;
+  border-bottom: 2px solid #0ea5e9;
+  padding-bottom: 3px;
+}
+.login-btn {
+  margin-left: 18px;
+  background: #0ea5e9;
+  color: white;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+/* HERO - BLUE */
+.hero {
+  background: linear-gradient(to bottom, #1a8fe3, #0e7fd1);
+  color: white;
+  text-align: center;
+  padding: 55px 20px;
+  margin: 0 12px;
+  border-radius: 0 0 10px 10px;
+}
+.hero h1 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+.hero p {
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: #e0f2fe;
+  margin-bottom: 20px;
+}
+.btn-orange {
+  background: #ff9a00;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 13px;
+  cursor: pointer;
+}
+.btn-outline {
+  background: transparent;
+  color: white;
+  border: 1.5px solid white;
+  padding: 9px 18px;
+  border-radius: 6px;
+  font-size: 13px;
+  margin-left: 10px;
+  cursor: pointer;
+}
+
+/* 3 CARDS - SIDE BY SIDE */
+.features {
+  display: flex;
+  gap: 18px;
+  padding: 22px 18px;
+  background: #f1f5f9;
+}
+.card {
+  flex: 1;
+  background: #fff;
+  border-radius: 8px;
+  padding: 20px;
+  border: 1.5px solid #1e3a5f;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+}
+.card h3 {
+  font-size: 14px;
+  color: #16406a;
+  margin-bottom: 8px;
+}
+.card p {
+  font-size: 12.5px;
+  color: #64748b;
+  line-height: 1.5;
+}
+
+/* FOOTER */
+.footer {
+  background: #0f172a;
+  color: #cbd5e1;
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 30px;
+  font-size: 13px;
+}
+.footer strong {
+  color: white;
+}
+
+@media (max-width: 768px) {
+  .features { flex-direction: column; }
+}

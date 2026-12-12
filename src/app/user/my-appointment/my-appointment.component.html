@@ -1,0 +1,38 @@
+<div class="page-bg">
+  
+
+  <div class="header-section">
+    <h1>My Appointments</h1>
+    <p>Logged in as {{ userEmail }}<br>
+    Manage and review your upcoming dental appointments</p>
+  </div>
+
+  <div *ngIf="myList.length === 0" class="empty">
+    No appointments booked yet.
+  </div>
+
+  <div class="grid">
+    <div class="card" *ngFor="let item of myList; let i = index">
+      <div class="card-header">
+        <div class="avatar">{{ getInitials(item) }}</div>
+        <div class="name">{{ item.patientName || item.name }}</div>
+        <span class="badge">✓ Confirmed</span>
+      </div>
+
+      <div class="card-row">
+        <span>📅 {{ item.date || item.appointmentDate }}</span>
+        <span>🕒 {{ item.time || item.appointmentTime }}</span>
+      </div>
+
+      <div class="card-row">
+        <span>🦷 {{ item.service || item.treatment || 'General Checkup' }}</span>
+      </div>
+
+      <button class="cancel-btn" (click)="cancelAppointment(i)">🗑️ Cancel</button>
+    </div>
+  </div>
+
+  <div class="footer" *ngIf="myList.length > 0">
+    {{ myList.length }} upcoming appointments • Need help? Contact Support
+  </div>
+</div>
