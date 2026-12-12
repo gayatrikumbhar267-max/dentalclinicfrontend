@@ -75,12 +75,39 @@
   gap: 30px;
   padding: 0 25px 30px;
 }
-.footer-content a { display: block; color: #ccc; text-decoration: none; margin: 5px 0; }
-.footer-content a:hover { color: white; }
-.footer-bottom {
-  border-top: 1px solid rgba(255,255,255,0.1);
-  text-align: center;
-  padding: 15px;
-  font-size: 13px;
-  color: #aaa;
+/* --- MOBILE FIX - FreshMart style --- */
+.hamburger {
+  display: none;
+  font-size: 28px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #0d1a3a;
+}
+
+@media (max-width: 768px) {
+  .nav-container {
+    padding: 12px 15px;
+    flex-wrap: wrap;
+  }
+  .logo { font-size: 20px; }
+  .hamburger { display: block; }
+  .nav-links {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 15px 0 5px 0;
+    background: white;
+  }
+  .nav-links.open { display: flex; }
+  .nav-links a { font-size: 17px; width: 100%; }
+  .login-btn { width: 100%; text-align: center; }
+
+  .footer-content {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    text-align: center;
+  }
 }

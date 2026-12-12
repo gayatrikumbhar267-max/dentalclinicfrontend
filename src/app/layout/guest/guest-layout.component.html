@@ -1,43 +1,31 @@
 <header class="navbar">
   <div class="nav-container">
     <div class="logo">
-      <span class="logo-icon">🦷</span> Dental<span>Care</span>
+      <a routerLink="/guest/home">🦷 Dental<span>Care</span></a>
     </div>
 
-    <nav class="nav-links">
-      <a routerLink="/guest/home" routerLinkActive="active" [routerLinkActiveOptions]="{exact:true}">Home</a>
-      <a routerLink="/guest/about-us" routerLinkActive="active">About</a>
-      <a routerLink="/guest/service" routerLinkActive="active">Services</a>
-      <a routerLink="/guest/contactus" routerLinkActive="active">Contact</a>
-      <a routerLink="/guest/register" routerLinkActive="active">Register</a>
-      <a routerLink="/guest/login" class="login-btn">Login</a>
+    <button class="hamburger" (click)="toggleMenu()">☰</button>
+
+    <nav class="nav-links" [class.open]="isMenuOpen">
+      <a routerLink="/guest/home" (click)="closeMenu()">Home</a>
+      <a routerLink="/guest/about" (click)="closeMenu()">About</a>
+      <a routerLink="/guest/services" (click)="closeMenu()">Services</a>
+      <a routerLink="/guest/doctors" (click)="closeMenu()">Doctors</a>
+      <a routerLink="/guest/contact" (click)="closeMenu()">Contact</a>
+      <a *ngIf="!isLoggedIn" routerLink="/guest/login" class="login-btn" (click)="closeMenu()">Login</a>
+      <a *ngIf="isLoggedIn" (click)="logout()" class="login-btn">Logout</a>
     </nav>
   </div>
 </header>
 
-<main class="main-content">
+<main>
   <router-outlet></router-outlet>
 </main>
 
 <footer class="footer">
   <div class="footer-content">
-    <div>
-      <h3>🦷 DentalCare</h3>
-      <p>Your smile, our priority. Best dental care in your city.</p>
-    </div>
-    <div>
-      <h4>Quick Links</h4>
-      <a routerLink="/guest/home">Home</a>
-      <a routerLink="/guest/service">Services</a>
-      <a routerLink="/guest/contactus">Contact</a>
-    </div>
-    <div>
-      <h4>Contact</h4>
-      <p>📍 Pune, Maharashtra</p>
-      <p>📞 +91 98765 43210</p>
-    </div>
-  </div>
-  <div class="footer-bottom">
-    <p>&copy; 2026 Dental Clinic Management System. All Rights Reserved.</p>
+    <div><h3>DentalCare</h3><p>Your smile, our priority.</p></div>
+    <div><h4>Quick Links</h4><a routerLink="/guest/home">Home</a></div>
+    <div><h4>Contact</h4><p>Kolhapur, Maharashtra</p></div>
   </div>
 </footer>
